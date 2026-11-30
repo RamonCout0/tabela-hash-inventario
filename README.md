@@ -14,7 +14,7 @@ Explicamos tabela hash usando o **inventário (mochila) de um personagem de RPG*
 |---|---|---|
 | 1 | **Guia de estudo** (teoria + prática, do zero) | [`docs/01-guia-de-estudo.md`](docs/01-guia-de-estudo.md) |
 | 2 | **Situação-problema e solução** (estilo maratona) | [`docs/02-situacao-problema.md`](docs/02-situacao-problema.md) |
-| 3 | **Apresentação** (31 slides, com anotações do que falar em cada um) | [`slides/apresentacao.pptx`](slides/apresentacao.pptx) · roteiro, divisão e perguntas: [`docs/03-roteiro-apresentacao.md`](docs/03-roteiro-apresentacao.md) |
+| 3 | **Apresentação** (31 slides) | [`slides/apresentacao.pdf`](slides/apresentacao.pdf) · versão editável com anotações do que falar: [`slides/apresentacao.pptx`](slides/apresentacao.pptx) · roteiro, divisão e perguntas: [`docs/03-roteiro-apresentacao.md`](docs/03-roteiro-apresentacao.md) |
 
 **Comece pelo guia de estudo.** Ele foi escrito para quem nunca viu o assunto.
 
@@ -70,6 +70,7 @@ A saída esperada de `BauDaGuilda` para o exemplo está em [`exemplos/saida1.txt
 │   ├── 02-situacao-problema.md
 │   └── 03-roteiro-apresentacao.md
 ├── slides/
+│   ├── apresentacao.pdf
 │   └── apresentacao.pptx
 ├── src/
 │   ├── Inventario.java
