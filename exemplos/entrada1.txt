@@ -1,0 +1,11 @@
+10
+ADD pocao 5
+ADD espada 1
+QRY pocao
+USE pocao 2
+USE pocao 10
+QRY pocao
+CNT
+USE espada 1
+CNT
+QRY machado
