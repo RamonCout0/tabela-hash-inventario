@@ -1,6 +1,6 @@
 # Tabela Hash: Estrutura e Funcionamento 🎒
 
-**Grupo:** _[NOME DO GRUPO]_
+**Grupo:** Grupo 4
 **Tema:** 2. Tabela Hash · 2.1 Estrutura e funcionamento
 **Integrantes:** Aaron · Ramon · Neemias · Thais
 
@@ -14,7 +14,7 @@ Explicamos tabela hash usando o **inventário (mochila) de um personagem de RPG*
 |---|---|---|
 | 1 | **Guia de estudo** (teoria + prática, do zero) | [`docs/01-guia-de-estudo.md`](docs/01-guia-de-estudo.md) |
 | 2 | **Situação-problema e solução** (estilo maratona) | [`docs/02-situacao-problema.md`](docs/02-situacao-problema.md) |
-| 3 | **Apresentação** (roteiro, divisão e perguntas) | [`docs/03-roteiro-apresentacao.md`](docs/03-roteiro-apresentacao.md) · slides: _[link ou `slides/apresentacao.pdf`]_ |
+| 3 | **Apresentação** (31 slides, com anotações do que falar em cada um) | [`slides/apresentacao.pptx`](slides/apresentacao.pptx) · roteiro, divisão e perguntas: [`docs/03-roteiro-apresentacao.md`](docs/03-roteiro-apresentacao.md) |
 
 **Comece pelo guia de estudo.** Ele foi escrito para quem nunca viu o assunto.
 
@@ -69,6 +69,8 @@ A saída esperada de `BauDaGuilda` para o exemplo está em [`exemplos/saida1.txt
 │   ├── 01-guia-de-estudo.md
 │   ├── 02-situacao-problema.md
 │   └── 03-roteiro-apresentacao.md
+├── slides/
+│   └── apresentacao.pptx
 ├── src/
 │   ├── Inventario.java
 │   ├── InventarioHashRuim.java
