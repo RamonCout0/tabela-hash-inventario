@@ -7,7 +7,7 @@
 
 | Parte | Quem | Slides | Tempo | Conteúdo |
 |---|---|---|---|---|
-| 1 | **Thais** | 1–8 | ~7 min | Abertura e introdução: o que é tabela hash, analogia, peças, endereçamento direto e a ideia da função hash |
+| 1 | **Tâmara Thais** | 1–8 | ~7 min | Abertura e introdução: o que é tabela hash, analogia, peças, endereçamento direto e a ideia da função hash |
 | 2 | **Ramon** | 9–15 | ~8 min | Função hash e colisões: método da divisão, boa função hash, hash de texto, código, colisão, encadeamento e endereçamento aberto |
 | 3 | **Neemias** | 16–19 | ~6 min | Desempenho: fator de carga, rehash, Baú da Guilda e comparação de tempo |
 | 4 | **Aaron** | 20–25 | ~7 min | Uso, prática e encerramento: HashMap, mundo real, exercício, dinâmica, revisão |
@@ -15,7 +15,7 @@
 
 ---
 
-## Parte 1 · Thais · Slides 1–8: Abertura e introdução
+## Parte 1 · Tâmara Thais · Slides 1–8: Abertura e introdução
 
 | Slide | O que falar |
 |---|---|

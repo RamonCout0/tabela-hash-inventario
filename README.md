@@ -2,7 +2,7 @@
 
 **Grupo:** Grupo 4
 **Tema:** 2. Tabela Hash · 2.1 Estrutura e funcionamento
-**Integrantes:** Aaron · Ramon · Neemias · Thais
+**Integrantes:** Aaron · Ramon · Neemias · Tâmara Thais
 
 Explicamos tabela hash usando o **inventário (mochila) de um personagem de RPG**: cada espaço da mochila é um *bucket*, e uma "regra mágica" (a **função hash**) diz em que espaço cada item fica.
 
