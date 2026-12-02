@@ -35,7 +35,10 @@ public class BauDaGuilda {
         BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
         StringBuilder saida = new StringBuilder();
 
-        int q = Integer.parseInt(in.readLine().trim());
+        // O PowerShell pode colocar caracteres invisiveis (BOM) no inicio da entrada:
+        // ficamos so com os digitos da primeira linha.
+        String primeiraLinha = in.readLine().replaceAll("[^0-9]", "");
+        int q = Integer.parseInt(primeiraLinha);
         Inventario bau = new Inventario();
 
         for (int i = 0; i < q; i++) {
